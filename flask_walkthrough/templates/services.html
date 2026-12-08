@@ -1,0 +1,9 @@
+{% extends "layout.html" %}
+{% block body %}
+    <h1>Our Services</h1>    
+    <ul>        
+        {% for s in services %}
+            <li>{{ s['name'] }} - ${{ s['price'] }}</li>        
+        {% endfor %}
+    </ul>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block body %}
+    <h1>Something is missing</h1>
+
+    <!-- Message comes from app.py and explains what went wrong. -->
+    <p>{{ message }}</p>
+
+    <p>
+        <a href="/checkin">Go back to the check-in form</a>
+    </p>
+{% endblock %}

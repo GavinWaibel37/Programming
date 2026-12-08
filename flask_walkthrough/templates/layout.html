@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Makes the page fit on phones and other small screens. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Medina Dog Grooming</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- The navigation bar appears on every page. -->
+    <nav>
+        <a href="/">Home</a> |
+        <a href="/about">About</a> |
+        <a href="/services">Services</a> |
+        <a href="/checkin">Check In</a>
+    </nav>
+
+    <main>
+        {% block body %}{% endblock %}
+    </main>
+</body>
+</html>
